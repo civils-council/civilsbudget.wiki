@@ -1,15 +1,15 @@
-Welcome to the civilsbudget wiki!
+### Welcome to the civilsbudget wiki!
 
-Hi :) My name is Vladimir Dybenko. I am happy to share my idea with you. 
-We build a new principles in government management. The first principle is direct voting for initiatives. 
-This application  helps implement direct voting for projects.
-Let's create a civil oriented world together!
+> Hi :) My name is Vladimir Dybenko. I am happy to share my idea with you. 
+> We build a new principles in government management. The first principle is direct voting for initiatives. 
+> This application  helps implement direct voting for projects.
+> Let's create a civil oriented world together!
 
-How it works
+## How it works
 
 Roles: Voter, Project Owner, Observers, Admins
 
-Admin create a new set of projects and define 
+Admin create a new **set of projects** and define 
 title, 
 description, 
 location (it could be country, region,city/village, a district of the city or street) 
