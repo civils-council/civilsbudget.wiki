@@ -24,3 +24,12 @@ Project Owner posted a new project into set of projects.
 
 Observer receive notification about new project. Observer approve or disapprove this project for publishing.
 
+## Who deploy it
+
+Clone repository
+`git clone https://github.com/civils-council/civilsbudget.git`
+
+Create database
+
+Run script
+`sudo sh reload.sh`
