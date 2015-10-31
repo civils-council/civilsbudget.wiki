@@ -32,4 +32,5 @@ Clone repository
 Create database
 
 Run script
-`sudo sh reload.sh`
+`sh reload.sh`
+and put '3'
